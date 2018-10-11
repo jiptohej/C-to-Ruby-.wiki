@@ -9,7 +9,8 @@
 
 ***
 
-A cotinuación mostramos la clase MyApp:
+En el fichero **myapp.rb** definimos la clase que constituirá la aplicación,
+a cotinuación mostramos la clase MyApp:
 
 ```ruby
 class MyApp
