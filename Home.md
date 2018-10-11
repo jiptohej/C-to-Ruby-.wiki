@@ -8,3 +8,13 @@
 1. Veremos que ventajas ofrece, frente a la documentación on-line
 
 ***
+`class MyApp
+ def call env
+      [200, {"Content-Type" => "text/html"}, ["#{Time.now} Bienvenidos a Rack" ]]
+ end
+end
+***
+
+
+
+***
