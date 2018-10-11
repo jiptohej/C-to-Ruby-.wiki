@@ -27,7 +27,7 @@ require './myapp.ru'
 run MyApp.new
 ```
 
-Lanzaremos la amplicación ejecutando la siguiente órden:
+Lanzaremos la aplicación ejecutando la siguiente órden:
 
 **$ ruby config.ru**
 
