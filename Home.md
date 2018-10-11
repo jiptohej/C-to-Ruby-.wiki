@@ -20,7 +20,7 @@ class MyApp
 end
 ```
 
-Ahora veamos cómo hay que solicitar la instanciación de nuestra nueva clase y la almacenaremos en el fichero **config.ru**
+Ahora veamos cómo hay que solicitar la instanciación de nuestra nueva clase en el fichero **config.ru**
 
 ```ruby
 require './myapp.ru'
