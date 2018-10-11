@@ -8,23 +8,10 @@
 1. Veremos que ventajas ofrece, frente a la documentación on-line
 
 ***
-`class MyApp
- def call env
-      [200, {"Content-Type" => "text/html"}, ["#{Time.now} Bienvenidos a Rack" ]]
- end
-end
-***
-`class MyApp
- def call env
-      [200, {"Content-Type" => "text/html"}, ["#{Time.now} Bienvenidos a Rack" ]]
- end
-end`
-> class MyApp
- def call env
-      [200, {"Content-Type" => "text/html"}, ["#{Time.now} Bienvenidos a Rack" ]]
- end
-end
-```
+
+A cotinuación mostramos la clase MyApp:
+
+```ruby
 class MyApp
  def call env
       [200, {"Content-Type" => "text/html"}, ["#{Time.now} Bienvenidos a Rack" ]]
@@ -32,14 +19,10 @@ class MyApp
 end
 ```
 ```ruby
-class MyApp
- def call env
-      [200, {"Content-Type" => "text/html"}, ["#{Time.now} Bienvenidos a Rack" ]]
- end
-end
-
-
+require './myapp.ru'
+run MyApp.new
 ```
+
 
 
 ***
