@@ -9,6 +9,10 @@
 
 ***
 
+vie oct 12 01:25:31 CEST 2018
+
+***
+
 En el fichero **myapp.rb** definimos la clase que constituirá la aplicación,
 a cotinuación mostramos la clase **MyApp**:
 
