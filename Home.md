@@ -31,6 +31,15 @@ class MyApp
  end
 end
 ```
+```
+class MyApp
+ def call env
+      [200, {"Content-Type" => "text/html"}, ["#{Time.now} Bienvenidos a Rack" ]]
+ end
+end
+
+
+```
 
 
 ***
