@@ -10,7 +10,7 @@
 ***
 
 En el fichero **myapp.rb** definimos la clase que constituirá la aplicación,
-a cotinuación mostramos la clase MyApp:
+a cotinuación mostramos la clase **MyApp**:
 
 ```ruby
 class MyApp
@@ -19,10 +19,19 @@ class MyApp
  end
 end
 ```
+
+Ahora veamos cómo hay que solicitar la instanciación de nuestra nueva clase y la almacenaremos en el fichero **config.ru**
+
 ```ruby
 require './myapp.ru'
 run MyApp.new
 ```
+
+Lanzaremos la amplicación ejecutando la siguiente órden:
+
+**$ ruby config.ru**
+
+
 
 
 
